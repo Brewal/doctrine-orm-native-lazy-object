@@ -1,0 +1,7 @@
+services:
+  test:
+    build: .
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: sh -lc "composer install && composer test"

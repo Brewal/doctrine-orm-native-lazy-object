@@ -1,0 +1,27 @@
+{
+  "name": "reproducer/doctrine-orm-native-lazy-object-uow",
+  "description": "Minimal reproducer for Doctrine ORM native lazy object UnitOfWork tracking.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.4",
+    "ext-pdo_sqlite": "*",
+    "doctrine/orm": "3.6.3",
+    "symfony/cache": "^7.4",
+    "symfony/var-exporter": "^7.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "DoctrineNativeLazyObjectReproducer\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
